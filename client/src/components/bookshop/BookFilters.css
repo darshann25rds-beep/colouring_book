@@ -1,0 +1,49 @@
+
+.book-filters {
+  padding: 35px 8%;
+  text-align: center;
+}
+
+.book-filters input {
+  width: 100%;
+  max-width: 550px;
+  padding: 15px 20px;
+  border: 1px solid #f0e5dc;
+  border-radius: 30px;
+  outline: none;
+  background: white;
+  margin-bottom: 25px;
+}
+
+.book-filters input:focus {
+  border-color: #d99a9a;
+}
+
+.book-category-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.book-category-list button {
+  border: 1px solid #eadbd3;
+  background: white;
+  color: #514642;
+  padding: 10px 20px;
+  border-radius: 25px;
+  transition: 0.2s ease;
+}
+
+.book-category-list button:hover,
+.book-category-list button.active {
+  background: #d99a9a;
+  border-color: #d99a9a;
+  color: white;
+}
+
+@media (max-width: 600px) {
+  .book-filters {
+    padding: 25px 5%;
+  }
+}

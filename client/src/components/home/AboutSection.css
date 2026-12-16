@@ -1,0 +1,36 @@
+
+.about-section {
+  padding: 100px 8%;
+  background: #f3eee6;
+  text-align: center;
+}
+
+.about-content {
+  max-width: 800px;
+  margin: auto;
+}
+
+.about-label {
+  color: var(--color-primary-dark);
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.about-content h2 {
+  margin: 20px 0;
+  font-family: var(--font-heading);
+  font-size: clamp(35px, 5vw, 55px);
+  line-height: 1.2;
+}
+
+.about-content h2 span {
+  color: var(--color-primary-dark);
+}
+
+.about-content p {
+  max-width: 680px;
+  margin: 18px auto;
+  color: var(--color-muted);
+  font-size: 16px;
+  line-height: 1.9;
+}

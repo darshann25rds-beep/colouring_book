@@ -1,0 +1,305 @@
+
+/* =================================
+   MEYRAZ - GLOBAL STYLES
+================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+
+/* =================================
+   1. CSS VARIABLES
+================================= */
+
+:root {
+  --color-background: #fffaf5;
+  --color-surface: #ffffff;
+
+  --color-primary: #d99a9a;
+  --color-primary-dark: #bd777b;
+
+  --color-secondary: #a8b99a;
+  --color-accent: #e9c995;
+
+  --color-text: #514642;
+  --color-muted: #93847d;
+  --color-border: #f0e5dc;
+
+  --font-heading: "Playfair Display", serif;
+  --font-body: "DM Sans", sans-serif;
+
+  --radius-small: 10px;
+  --radius-medium: 18px;
+  --radius-large: 28px;
+
+  --shadow-soft: 0 6px 24px rgba(90, 65, 50, 0.08);
+}
+
+
+/* =================================
+   2. RESET
+================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.app {
+  width: 100%;
+  overflow: hidden;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+
+/* =================================
+   3. TYPOGRAPHY
+================================= */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  line-height: 1.25;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+p {
+  color: var(--color-muted);
+}
+
+
+/* =================================
+   4. COMMON SECTION STYLES
+================================= */
+
+section {
+  width: 100%;
+}
+
+.section-heading {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 45px;
+  padding: 0 20px;
+}
+
+.section-heading span {
+  display: inline-block;
+  color: var(--color-primary-dark);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.section-heading h2 {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.section-heading p {
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+
+/* =================================
+   5. COMMON BUTTON STYLES
+================================= */
+
+.primary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 26px;
+  background: var(--color-primary);
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.primary-button:hover {
+  background: var(--color-primary-dark);
+  transform: translateY(-2px);
+}
+
+
+/* =================================
+   6. COMMON CONTAINER
+================================= */
+
+.container {
+  width: 84%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+
+/* =================================
+   7. TABLET RESPONSIVENESS
+================================= */
+
+@media (max-width: 900px) {
+
+  .container {
+    width: 90%;
+  }
+
+  .section-heading h2 {
+    font-size: 32px;
+  }
+
+  .navbar {
+    padding: 15px 4%;
+  }
+
+  .navbar-links {
+    gap: 12px;
+  }
+
+  .navbar-links a {
+    font-size: 13px;
+  }
+
+  .characters-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .footer-content {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+/* =================================
+   8. MOBILE RESPONSIVENESS
+================================= */
+
+@media (max-width: 600px) {
+
+  html {
+    scroll-padding-top: 150px;
+  }
+
+  .container {
+    width: 92%;
+  }
+
+  .section-heading {
+    margin-bottom: 30px;
+  }
+
+  .section-heading h2 {
+    font-size: 27px;
+  }
+
+  .section-heading p {
+    font-size: 14px;
+  }
+
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px 4%;
+  }
+
+  .navbar-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 14px;
+  }
+
+  .navbar-links a {
+    font-size: 12px;
+  }
+
+  .navbar-button {
+    display: none;
+  }
+
+  .characters-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .footer-brand p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+
+/* =================================
+   9. SMALL MOBILE SCREENS
+================================= */
+
+@media (max-width: 380px) {
+
+  .section-heading h2 {
+    font-size: 24px;
+  }
+
+  .navbar-links {
+    gap: 8px 10px;
+  }
+
+  .characters-grid {
+    grid-template-columns: 1fr;
+  }
+}
